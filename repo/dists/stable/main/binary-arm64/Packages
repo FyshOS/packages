@@ -76,6 +76,22 @@ MD5sum: b212a491ea3634a51d822d78d588f4aa
 SHA1: e1260a5c084c6fe6d0f135999613aa984d62b6a8
 SHA256: 670e3196ccf9e561359ea82798dea7403e56b2da48c63ced0508e4276a32099b
 
+Package: surfy
+Version: 0.0.1-2
+Architecture: arm64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 31386
+Depends: libc6 (>= 2.34), libgl1, libglib2.0-0t64 (>= 2.28.0), libwayland-server0 (>= 1.3.92), libwpe-1.0-1 (>= 1.3.0), libwpebackend-fdo-1.0-1 (>= 1.8.0), libwpewebkit-2.0-1 (>= 2.46.0), libx11-6 (>= 2:1.2.99.901)
+Section: web
+Priority: optional
+Homepage: https://fyshos.com
+Description: Internet browser
+Filename: pool/main/s/surfy/surfy_0.0.1-2_arm64.deb
+Size: 15194276
+MD5sum: 4e42029e99a0c3e1a4f5f4dbc60e060b
+SHA1: a48956253e2ee553eff6be8389776c9805d9eb8b
+SHA256: 2529198a7aceb30d4689eb743cf2a4d7e32be7287a38b70d09ee17ef60de6e49
+
 Package: tyde
 Version: 0.4.99-5
 Architecture: arm64
