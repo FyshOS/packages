@@ -1,5 +1,5 @@
 {
-  "generated": "2026-08-31T19:58:20.683502146Z",
+  "generated": "2026-10-24T13:53:26.374665911Z",
   "suites": [
     "stable"
   ],
@@ -12,7 +12,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 36395008,
+      "installedSize": 34041856,
       "downloads": [
         {
           "architecture": "amd64",
@@ -34,6 +34,38 @@
           "filename": "pool/main/f/fin/fin_0.1.0-5_i386.deb",
           "size": 18346912,
           "sha256": "e6a0355273e06a3854e4e6d5f35bf365b61550c0abb82717c9013ecbf78b54e7"
+        }
+      ]
+    },
+    {
+      "name": "fyles",
+      "version": "0.2.0-2",
+      "component": "main",
+      "section": "misc",
+      "description": "Fyles",
+      "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
+      "installedSize": 23508992,
+      "downloads": [
+        {
+          "architecture": "amd64",
+          "version": "0.2.0-2",
+          "filename": "pool/main/f/fyles/fyles_0.2.0-2_amd64.deb",
+          "size": 9589404,
+          "sha256": "10f8d9a01c2f515564ce4b163ef58a2431683da0c24c217ea46dca3fa7c1f731"
+        },
+        {
+          "architecture": "arm64",
+          "version": "0.2.0-2",
+          "filename": "pool/main/f/fyles/fyles_0.2.0-2_arm64.deb",
+          "size": 8736512,
+          "sha256": "27674902f085c294a585a654fd2357d2168906869f6f6eab1df8cd254865ca5d"
+        },
+        {
+          "architecture": "i386",
+          "version": "0.2.0-2",
+          "filename": "pool/main/f/fyles/fyles_0.2.0-2_i386.deb",
+          "size": 9290012,
+          "sha256": "a5fec0ab7262bc648b877ce8139c0034aae7feac0c92cc387cc40b0abaf6837a"
         }
       ]
     },
@@ -143,7 +175,7 @@
       "description": "FyshOS desktop environment",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 72075264,
+      "installedSize": 75873280,
       "downloads": [
         {
           "architecture": "amd64",

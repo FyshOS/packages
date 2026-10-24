@@ -5,44 +5,44 @@ Origin: FyshOS
 Label: FyshOS
 Suite: stable
 Codename: stable
-Date: Mon, 31 Aug 2026 19:58:03 UTC
-Valid-Until: Tue, 31 Aug 2027 19:58:03 UTC
+Date: Sat, 24 Oct 2026 13:53:18 UTC
+Valid-Until: Sun, 24 Oct 2027 13:53:18 UTC
 Architectures: amd64 arm64 i386
 Components: main
 Description: FyshOS package repository
 MD5Sum:
- 6c2ff440035075c34bcd0160ab184e3e             2675 main/binary-amd64/Packages
- b1c375dd4846565865972796d0b7cbae             1008 main/binary-amd64/Packages.gz
+ 7390c95c4dea22aceb9d09b9ab3b2c7e             3163 main/binary-amd64/Packages
+ 0e4b2068198f432dbc6a84df1efbc3ea             1136 main/binary-amd64/Packages.gz
  fcc1c712f6778645ebd5fe848bb3865c               81 main/binary-amd64/Release
- 2d35113f6e23f55dff98e0bb52f1d7fd             2675 main/binary-arm64/Packages
- 45369e102d9647b1f2bdec3aed5bb436             1009 main/binary-arm64/Packages.gz
+ c56d6c47c0802c992662614d8f357989             3163 main/binary-arm64/Packages
+ 22523f79e8a119a41df1c7ffc3107877             1135 main/binary-arm64/Packages.gz
  8df3d956882aae4dd6e70f8638006b4c               81 main/binary-arm64/Release
- 1ab4a09b8660d07480e3559446b49eb5             2665 main/binary-i386/Packages
- 4722d9448c6bb1484803ef4c5030b27e             1013 main/binary-i386/Packages.gz
+ 6c530dc2331ec8f1da3f8ac2bc36e087             3151 main/binary-i386/Packages
+ 1236bffd994e847dbf9dcfc1f58e354f             1137 main/binary-i386/Packages.gz
  4445fafb2cbffb767be666600f1b1cd4               80 main/binary-i386/Release
 SHA256:
- 2358f079c8875e9df188466e4735424b0b681b7c8b252f9391f92a8881e4db99             2675 main/binary-amd64/Packages
- 21ca9c2eeb62084a47274bd0546d799964fc77421be2096c64c906b2fb7db01c             1008 main/binary-amd64/Packages.gz
+ bdbbe2e56b7fa6764e17493158ba3fc0102881de7b134bb2dc246e4f32b217c8             3163 main/binary-amd64/Packages
+ d014372cc1d1e26c399ae03caf54b4259e518b3c0cd00833d5b6a17e04d176e4             1136 main/binary-amd64/Packages.gz
  ee4b6be87f354c8bbce231a9d8b6b616769e48c65a0028b4d06fff1fe0b28a10               81 main/binary-amd64/Release
- ae42728e114f5088a29235d983dd3b79658499e3e8dbc355a0699ff867fe9f42             2675 main/binary-arm64/Packages
- ed7458504293ba24f4683aa2388e7369e6b579afdac488df83a9855860c1347e             1009 main/binary-arm64/Packages.gz
+ ab3b40a0977fab6e5abf4cb84f5717e10dbc6980d5c9b6b642bdaa0e16ac1f14             3163 main/binary-arm64/Packages
+ 73c43fecc8a82e45b069aad6ed52125ef8ad7f84ff925ac20a07bc776092a0b4             1135 main/binary-arm64/Packages.gz
  8ba103997c57b511eaa71d5ece1c7b45b947ef734c13e27c0a10f0825953e594               81 main/binary-arm64/Release
- 5b8a2ab6157c5967c55d73394181c374710ab4e6f9be7cc1938c167f1889e267             2665 main/binary-i386/Packages
- b2b1f505be56eb9377fa3042f65635b33758512b4e876f8462cfc1f5cc0bb68f             1013 main/binary-i386/Packages.gz
+ c491b4d873eb64b154dd03865fd80a24138ea8b16f6a7947c3568e5eff9801f5             3151 main/binary-i386/Packages
+ 280e6bfd4363f1c61a29b5babf043e9a20cddc539cbd4a4e0aff59d4ce2c863d             1137 main/binary-i386/Packages.gz
  6efdd23208b33ac028eab3ef05749b1cca87ca2731bef83538f9cf387e9de789               80 main/binary-i386/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE9Q9WMkxg0gF/FLnoaxZMqekkhEIFAmqV3MsACgkQaxZMqekk
-hELEyw//dhlgg+SlBu4dZ5tDHb/oZuEDvy3wTkA9UUDPqu2SA1DSm5TpHdy0fxXv
-psGsN0jzo86oer8rtD8xos6iUkz7vrHMdoNYHshSA8RXWvZWoqtqM2x9tpHNe+MW
-+11F/5ojnoDQPva9BHVhUyuUoM6BFeW9PeUlsUvn3P99+quLnEE7yKnA/2FvxOaK
-nppJcvxXeiHf5PRIyIEWinKZIJC0eAWQTVCH8RPANaREJiQ/dlS6CJzOWD0/TPyH
-M04FY/PjAnoovUEIwLdkLgTTzeaTrUcj23sWW3tdFaO/rw43sVFkB3MPr1xhucfu
-7Cm66El8Ap4GBa5uWY3lmP8fEVt6AkpLE8to22N6C9jnBVMZz4n8z70MxpLIIi+V
-21eklxNyybjzbjGRxsW2iZ/khrBTfibmrgdy3Db8gHYxkbgtCrsgGab5ErjkNIrZ
-g+oPPGiOx3HvzRBoqGRMdwrh7BBFJKnS29cO4hhKhvbQAgd/1LRSymuO+eIVSzef
-ZrxxhqSajF/LCoTtGb7sSItVKHrOvOlN53BwiFPBTUy0rMAIfVmvNPE2WdB7dtPt
-32bNT17v8m8VHmdayzPpBE1gPFuA/G4hC8WAXN1rioQmz4vtLV+T5QPWjl/CAgbH
-M07MTVtziCoQ/sQxoUUBH5z4X4aBKYjqiZid5OW8goJiB4+91kw=
-=27Z2
+iQIzBAEBCgAdFiEE9Q9WMkxg0gF/FLnoaxZMqekkhEIFAmrcuE4ACgkQaxZMqekk
+hEKjDw/8CLKf15DmjJqKbhNIGj77aF7RQBHznMvAmiJbvWMB5xO0hbWjHj/Ypr00
+VpWSqXBh5/bmk1AmxOq+VQ/y5grcja/2QqanbuytzxXs2MS0lmEurc2D3P1nXZa0
+hhCi39+tuVn4YmGqk6Tk5pr9gZdUue5yfTNaFbsdxdD4v8kVFNxk9nr3DbPAIDmt
+q6mAc9EjZZImK9fiRGK0qWi3IDttQs3+aYfwSUJC0uD/aaZ5U1j01BqBoSisBi33
+A/rrW8Ft/NqYntmfJZLNWIc0ynHFst+7lFPVNW/oKVvjSKVynKooQ1j9t/Qppvgn
+VpLcXGtE6v5szKSRiVRCczEcxs4mQbN8s9wlldNC7GkaVY47jACcv1hAk//c1Kb7
+FuMVc7hxQjv3MY9PCJEtjV7tsdt1yAahemO/4aP6rFyVi2+8E6id4dOh+egDdInI
+hnHl/Ger54+7jeJrK5C8eae5EwruUb0gIaztP68yq0KuLmSOjU4LG0atMoS3QaKJ
+E6YHTdDPPD9zKylK6EzPq7yEtIb9iU60jqLA53e/TbMwr+TPiBUYpM68hZ2kGaZx
+fJ+gwiMwheFIPCABecguWihpisCk45o3OccCiQMQi9jXvRbkeywf6nxijxq6c3P5
+41SGiLh1Q3j5qVvOVxKTwxWJ4L0+wTkJeldxzjPiFRH9VKG7v68=
+=N8BZ
 -----END PGP SIGNATURE-----
