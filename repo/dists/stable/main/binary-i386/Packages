@@ -92,3 +92,19 @@ MD5sum: 5dbe6cf5f8cba7632fccb06f376b7685
 SHA1: 11cf8e409aae557ae0d6201fc21b5689f212bba8
 SHA256: b2f732d9977ea319f7a1caec11dffb098367e6fb9bf337644047b8bf0d1c3a67
 
+Package: tyde
+Version: 0.5.0-1
+Architecture: i386
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 70952
+Depends: libc6 (>= 2.34), libgl1, libpam0g (>= 0.99.7.1)
+Section: x11
+Priority: optional
+Homepage: https://fyshos.com
+Description: FyshOS desktop environment
+Filename: pool/main/t/tyde/tyde_0.5.0-1_i386.deb
+Size: 37133516
+MD5sum: f72bfedf96017c1fcd1aa8041fc7ce00
+SHA1: 61cecb8046fe775da63cfb3f9fb376737be12df6
+SHA256: d74b484b2ffead474630ea135e2193c381dd8123d008e6be94b5cceb6bb6ac1d
+
