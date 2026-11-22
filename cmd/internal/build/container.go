@@ -74,6 +74,32 @@ if [ -n "$CHOWN_TO" ]; then
 fi
 `
 
+// FyneBuildDepends are the development packages a Fyne application compiles
+// against on Linux. They are installed for every build, ahead of whatever the
+// project lists for itself.
+var FyneBuildDepends = []string{
+	"libgl1-mesa-dev",
+	"xorg-dev",
+	"libwayland-dev",
+	"libxkbcommon-dev",
+}
+
+// buildDepends is the full list to install: the Fyne set, then the project's
+// own additions, with repeats dropped.
+func buildDepends(extra []string) []string {
+	seen := map[string]bool{}
+	var out []string
+	for _, list := range [][]string{FyneBuildDepends, extra} {
+		for _, pkg := range list {
+			if !seen[pkg] {
+				seen[pkg] = true
+				out = append(out, pkg)
+			}
+		}
+	}
+	return out
+}
+
 // runContainer performs one architecture's build.
 func runContainer(source, staging, meta, arch string, img buildImage, s *spec, opts ProjectOptions, rootful bool) error {
 	// The build writes into the source tree, so work from a copy: a foreign
@@ -146,7 +172,7 @@ func runContainer(source, staging, meta, arch string, img buildImage, s *spec, o
 		"-v", goCache+":/root/.cache/go-build",
 		"-v", goMod+":/root/go/pkg/mod",
 		"-e", "BACKPORTS="+img.backports,
-		"-e", "BUILD_DEPS="+strings.Join(opts.BuildDepends, " "),
+		"-e", "BUILD_DEPS="+strings.Join(buildDepends(opts.BuildDepends), " "),
 		"-e", "MAKE_TARGETS="+strings.Join(makeTargets, " "),
 		"-e", "INSTALL_TARGET="+installTarget,
 		"-e", "PREFIX="+s.Prefix,

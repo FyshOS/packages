@@ -269,7 +269,7 @@ func makeProject(args []string) error {
 	priority := fs.String("priority", "", "package priority")
 	maintainer := fs.String("maintainer", "", "maintainer name and address")
 	depends := fs.String("depends", "", "runtime dependencies, used only if they cannot be read from the binaries")
-	buildDeps := fs.String("build-deps", "", "space or comma separated Debian packages the build needs")
+	buildDeps := fs.String("build-deps", "", "space or comma separated Debian packages the build needs, beyond those every Fyne build gets")
 	description := fs.String("description", "", "one-line description")
 	homepage := fs.String("homepage", "", "project URL")
 	prefix := fs.String("prefix", "/usr", "install prefix passed to the install target")

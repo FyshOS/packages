@@ -33,8 +33,9 @@ type ProjectOptions struct {
 	// Depends is used when dependencies cannot be worked out from the built
 	// binaries. Normally dpkg-shlibdeps does that job inside the container.
 	Depends []string
-	// BuildDepends are the Debian packages the build needs. golang-go, make
-	// and dpkg-dev are always installed and need not be listed.
+	// BuildDepends are the Debian packages the build needs beyond the usual.
+	// golang-go, make, dpkg-dev and FyneBuildDepends are always installed and
+	// need not be listed.
 	BuildDepends []string
 
 	MakeTargets   []string // default: build

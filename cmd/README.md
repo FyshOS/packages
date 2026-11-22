@@ -196,6 +196,10 @@ rather than a hopeful `libc6`) and there is no hand-written list to drift.
 `-build-deps` is the one list the makefile does have to carry: the packages
 the build itself needs. It sits next to the target it belongs to.
 
+What every Fyne build needs is installed without being asked for: the OpenGL
+and X11 headers, and the Wayland ones. So `-build-deps` only has to name
+what is particular to the project, such as PAM.
+
 A subdirectory argument names where the command lives, exactly as it does for
 `fyshpkg package`. Saver keeps its `FyneApp.toml` beside its command, so:
 
