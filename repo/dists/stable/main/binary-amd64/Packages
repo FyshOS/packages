@@ -29,6 +29,21 @@ MD5sum: 3757c6f4cd7d1a8d189cbf566df64c8f
 SHA1: e0e7c40c49edf303a8a508a589c46c1da2d0fa6b
 SHA256: 10f8d9a01c2f515564ce4b163ef58a2431683da0c24c217ea46dca3fa7c1f731
 
+Package: fyles
+Version: 0.2.1-4
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 24967
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: File manager
+Filename: pool/main/f/fyles/fyles_0.2.1-4_amd64.deb
+Size: 9656784
+MD5sum: f4a48c35e15fd307be69192c4955f682
+SHA1: 1a88772620aa5763fc33e3b5ef75f284ca1c755c
+SHA256: 4d99b425d57c1e651ef4066630442f126b762ae4d83df233aea816d4edfc0e9d
+
 Package: fyne-applications
 Version: 0.3.0-5
 Architecture: amd64
