@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T21:07:10.932196368Z",
+  "generated": "2026-12-04T22:00:14.512672587Z",
   "suites": [
     "stable"
   ],
@@ -12,7 +12,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 36395008,
+      "installedSize": 34436096,
       "downloads": [
         {
           "architecture": "amd64",
@@ -77,7 +77,7 @@
       "description": "Fyne Applications",
       "homepage": "https://apps.fyne.io",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 27301888,
+      "installedSize": 28489728,
       "downloads": [
         {
           "architecture": "amd64",
@@ -109,7 +109,7 @@
       "section": "misc",
       "description": "FyneTerm",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 24552448,
+      "installedSize": 25393152,
       "downloads": [
         {
           "architecture": "amd64",
@@ -142,7 +142,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 30802944,
+      "installedSize": 31227904,
       "downloads": [
         {
           "architecture": "amd64",
@@ -169,60 +169,60 @@
     },
     {
       "name": "surfy",
-      "version": "0.0.1-2",
+      "version": "0.0.1-3",
       "component": "main",
       "section": "web",
       "description": "Internet browser",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 32139264,
+      "installedSize": 34147328,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.0.1-2",
-          "filename": "pool/main/s/surfy/surfy_0.0.1-2_amd64.deb",
-          "size": 16770372,
-          "sha256": "d37d95ff35190c78ca944967ac41dc08e5d53033cef3b831397250c06918b442"
+          "version": "0.0.1-3",
+          "filename": "pool/main/s/surfy/surfy_0.0.1-3_amd64.deb",
+          "size": 16886264,
+          "sha256": "74064e69c7574890f8293a5858b8abf67bde7e57ed76762b8958c7473ba616dd"
         },
         {
           "architecture": "arm64",
-          "version": "0.0.1-2",
-          "filename": "pool/main/s/surfy/surfy_0.0.1-2_arm64.deb",
-          "size": 15194276,
-          "sha256": "2529198a7aceb30d4689eb743cf2a4d7e32be7287a38b70d09ee17ef60de6e49"
+          "version": "0.0.1-3",
+          "filename": "pool/main/s/surfy/surfy_0.0.1-3_arm64.deb",
+          "size": 15338372,
+          "sha256": "bbb73024e1c54a21f4d17b58fb16e306c5e2fb6d523203264b417df230c6460b"
         }
       ]
     },
     {
       "name": "tyde",
-      "version": "0.5.0-1",
+      "version": "0.5.1-1",
       "component": "main",
       "section": "x11",
       "description": "FyshOS desktop environment",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 72215552,
+      "installedSize": 76563456,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.5.0-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.0-1_amd64.deb",
-          "size": 38468564,
-          "sha256": "38b38def845e86465551b94797aa93ac674c9b6542b21c5793e8694e96d518d7"
+          "version": "0.5.1-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.1-1_amd64.deb",
+          "size": 38742384,
+          "sha256": "986a2435a84c30a63a9d56a20c6961daf00cbc57cb6d83cc911d7c1e9eabff95"
         },
         {
           "architecture": "arm64",
-          "version": "0.5.0-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.0-1_arm64.deb",
-          "size": 35546056,
-          "sha256": "08a510497b2a46bf8a2314dc510798ebc28ffa815092d8bf09b0d82905a3fa38"
+          "version": "0.5.1-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.1-1_arm64.deb",
+          "size": 35779656,
+          "sha256": "2ef2e8b8b5e296295696e32970f059ba0a09eda1f5448e10d85753e69aa7858b"
         },
         {
           "architecture": "i386",
-          "version": "0.5.0-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.0-1_i386.deb",
-          "size": 37133516,
-          "sha256": "d74b484b2ffead474630ea135e2193c381dd8123d008e6be94b5cceb6bb6ac1d"
+          "version": "0.5.1-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.1-1_i386.deb",
+          "size": 37377464,
+          "sha256": "acd23c697eadd002319984efa6dc01afe09a0f3b64e7c96f3e2b01cd5f3c3b43"
         }
       ]
     }

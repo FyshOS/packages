@@ -107,6 +107,22 @@ MD5sum: f68ab3de0906cb77f7eb54299a209b1a
 SHA1: 248aa8da90b7c42941494642b626a2f4a77baefa
 SHA256: d37d95ff35190c78ca944967ac41dc08e5d53033cef3b831397250c06918b442
 
+Package: surfy
+Version: 0.0.1-3
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 33347
+Depends: libc6 (>= 2.38), libgl1, libglib2.0-0t64 (>= 2.28.0), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.3.92), libwpe-1.0-1 (>= 1.12.0), libwpebackend-fdo-1.0-1 (>= 1.8.0), libwpewebkit-2.0-1 (>= 2.46.0)
+Section: web
+Priority: optional
+Homepage: https://fyshos.com
+Description: Internet browser
+Filename: pool/main/s/surfy/surfy_0.0.1-3_amd64.deb
+Size: 16886264
+MD5sum: d8982783e0c0c2602ca09752f8b19487
+SHA1: 8362d2ac2d7135b61557069e2881f4c2a05243dd
+SHA256: 74064e69c7574890f8293a5858b8abf67bde7e57ed76762b8958c7473ba616dd
+
 Package: tyde
 Version: 0.4.99-5
 Architecture: amd64
@@ -138,4 +154,20 @@ Size: 38468564
 MD5sum: aeaab28486ff26a05614f3627135fe90
 SHA1: 939f8938363dc2b78c8d54f6b0377c5cf4cbeda6
 SHA256: 38b38def845e86465551b94797aa93ac674c9b6542b21c5793e8694e96d518d7
+
+Package: tyde
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 74769
+Depends: libc6 (>= 2.38), libgl1, libpam0g (>= 0.99.7.1)
+Section: x11
+Priority: optional
+Homepage: https://fyshos.com
+Description: FyshOS desktop environment
+Filename: pool/main/t/tyde/tyde_0.5.1-1_amd64.deb
+Size: 38742384
+MD5sum: 2f96edeb5b4b1c70aa05c493c2bada96
+SHA1: 51bece70367be43e6aad6c8024436de6096f285a
+SHA256: 986a2435a84c30a63a9d56a20c6961daf00cbc57cb6d83cc911d7c1e9eabff95
 
