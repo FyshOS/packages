@@ -75,6 +75,21 @@ MD5sum: bee34ab1543378409ff3398ff5772a21
 SHA1: 4bf00b29a05d0e3f7c2c9327e24926ab18c7f2ba
 SHA256: 6b9c6998fbc434b0ecdedc28d1363b8bb4a576d1dca64117bb014a92dda2e547
 
+Package: fyneterm
+Version: 0.1.1-7
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 25143
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: FyneTerm
+Filename: pool/main/f/fyneterm/fyneterm_0.1.1-7_amd64.deb
+Size: 9713864
+MD5sum: 0fbc4c29cd0054739d04f6d4b1e8deda
+SHA1: 98423dea061be6bfd32f1ff9a4f0a5b4ab14035f
+SHA256: 6f93ac55e911dbf4c0d290501131837333f6b97bce711c4211b3235c85454cfc
+
 Package: fyshsaver
 Version: 0.1.0-12
 Architecture: amd64
@@ -122,6 +137,38 @@ Size: 16886264
 MD5sum: d8982783e0c0c2602ca09752f8b19487
 SHA1: 8362d2ac2d7135b61557069e2881f4c2a05243dd
 SHA256: 74064e69c7574890f8293a5858b8abf67bde7e57ed76762b8958c7473ba616dd
+
+Package: surfy
+Version: 0.0.2-4
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 36496
+Depends: libc6 (>= 2.38), libgl1, libglib2.0-0t64 (>= 2.28.0), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.3.92), libwpe-1.0-1 (>= 1.12.0), libwpebackend-fdo-1.0-1 (>= 1.8.0), libwpewebkit-2.0-1 (>= 2.46.0)
+Section: web
+Priority: optional
+Homepage: https://fyshos.com
+Description: Internet browser
+Filename: pool/main/s/surfy/surfy_0.0.2-4_amd64.deb
+Size: 19789732
+MD5sum: 28728aa4ccecc1b6f6a651b1251ab3f8
+SHA1: f53decc14d498e5af1cffa02ce79661d8fb36c17
+SHA256: 4e4967cbdd4ae6bfbd7fef222a23602c248aa00d983d7c395bb93c5590874a38
+
+Package: surfy
+Version: 0.0.2-5
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 36496
+Depends: libc6 (>= 2.38), libgl1, libglib2.0-0t64 (>= 2.28.0), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.3.92), libwpe-1.0-1 (>= 1.12.0), libwpebackend-fdo-1.0-1 (>= 1.8.0), libwpewebkit-2.0-1 (>= 2.46.0)
+Section: web
+Priority: optional
+Homepage: https://fyshos.com
+Description: Internet browser
+Filename: pool/main/s/surfy/surfy_0.0.2-5_amd64.deb
+Size: 19788908
+MD5sum: 99e66efd2fb0056ad6c0e80d8add2365
+SHA1: 1312d0525d355ff1df10812da329c3dc37f94e91
+SHA256: 44009c3ac53ecc5e787749582ba0cf42a5a6e623800a721c87e274db51c73de1
 
 Package: tyde
 Version: 0.4.99-5

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T22:00:14.512672587Z",
+  "generated": "2026-12-05T16:37:32.386336548Z",
   "suites": [
     "stable"
   ],
@@ -12,7 +12,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 34436096,
+      "installedSize": 36395008,
       "downloads": [
         {
           "architecture": "amd64",
@@ -44,7 +44,7 @@
       "section": "misc",
       "description": "File manager",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 23707648,
+      "installedSize": 25566208,
       "downloads": [
         {
           "architecture": "amd64",
@@ -77,7 +77,7 @@
       "description": "Fyne Applications",
       "homepage": "https://apps.fyne.io",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 28489728,
+      "installedSize": 26493952,
       "downloads": [
         {
           "architecture": "amd64",
@@ -104,33 +104,33 @@
     },
     {
       "name": "fyneterm",
-      "version": "0.1.0-4",
+      "version": "0.1.1-7",
       "component": "main",
       "section": "misc",
       "description": "FyneTerm",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 25393152,
+      "installedSize": 25746432,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.1.0-4",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.0-4_amd64.deb",
-          "size": 9798716,
-          "sha256": "6b9c6998fbc434b0ecdedc28d1363b8bb4a576d1dca64117bb014a92dda2e547"
+          "version": "0.1.1-7",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_amd64.deb",
+          "size": 9713864,
+          "sha256": "6f93ac55e911dbf4c0d290501131837333f6b97bce711c4211b3235c85454cfc"
         },
         {
           "architecture": "arm64",
-          "version": "0.1.0-4",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.0-4_arm64.deb",
-          "size": 8967652,
-          "sha256": "40c798eb65b8b52d234bc775c2608fe1ab3e13c4c0509a9e3e32494b6d00c9f9"
+          "version": "0.1.1-7",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_arm64.deb",
+          "size": 8918368,
+          "sha256": "1b88db84b6d24469186d6d757f8b8c0c724c604feee2d922f84fde08d5815279"
         },
         {
           "architecture": "i386",
-          "version": "0.1.0-4",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.0-4_i386.deb",
-          "size": 9440324,
-          "sha256": "07adbabf2b5c29478130bc9afdb8e48cb9a7e6df2ce412f241bb415c7f879c37"
+          "version": "0.1.1-7",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_i386.deb",
+          "size": 9428076,
+          "sha256": "5bb254a6887ea412a3111cf5ac13d8a3693e826d0a8bfc8c021333207de68ac3"
         }
       ]
     },
@@ -142,7 +142,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 31227904,
+      "installedSize": 30802944,
       "downloads": [
         {
           "architecture": "amd64",
@@ -169,27 +169,27 @@
     },
     {
       "name": "surfy",
-      "version": "0.0.1-3",
+      "version": "0.0.2-5",
       "component": "main",
       "section": "web",
       "description": "Internet browser",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 34147328,
+      "installedSize": 37371904,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.0.1-3",
-          "filename": "pool/main/s/surfy/surfy_0.0.1-3_amd64.deb",
-          "size": 16886264,
-          "sha256": "74064e69c7574890f8293a5858b8abf67bde7e57ed76762b8958c7473ba616dd"
+          "version": "0.0.2-5",
+          "filename": "pool/main/s/surfy/surfy_0.0.2-5_amd64.deb",
+          "size": 19788908,
+          "sha256": "44009c3ac53ecc5e787749582ba0cf42a5a6e623800a721c87e274db51c73de1"
         },
         {
           "architecture": "arm64",
-          "version": "0.0.1-3",
-          "filename": "pool/main/s/surfy/surfy_0.0.1-3_arm64.deb",
-          "size": 15338372,
-          "sha256": "bbb73024e1c54a21f4d17b58fb16e306c5e2fb6d523203264b417df230c6460b"
+          "version": "0.0.2-5",
+          "filename": "pool/main/s/surfy/surfy_0.0.2-5_arm64.deb",
+          "size": 18244812,
+          "sha256": "43b3efaa353b5138fbfdce944e51cdb806abb3fad4328c384e8a0bd195d76708"
         }
       ]
     },

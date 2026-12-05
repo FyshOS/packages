@@ -75,6 +75,21 @@ MD5sum: 373ac6f633a385030e8af1cf6bcea671
 SHA1: e6bc994759c5c675635f3feb45907ad2d4cb6cfd
 SHA256: 07adbabf2b5c29478130bc9afdb8e48cb9a7e6df2ce412f241bb415c7f879c37
 
+Package: fyneterm
+Version: 0.1.1-7
+Architecture: i386
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 24232
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: FyneTerm
+Filename: pool/main/f/fyneterm/fyneterm_0.1.1-7_i386.deb
+Size: 9428076
+MD5sum: 63a11c7b61c2251681a480ad830ea165
+SHA1: c13241e35a50c5c1e7c4ea783ed64228ab4d7a5d
+SHA256: 5bb254a6887ea412a3111cf5ac13d8a3693e826d0a8bfc8c021333207de68ac3
+
 Package: fyshsaver
 Version: 0.1.0-12
 Architecture: i386
