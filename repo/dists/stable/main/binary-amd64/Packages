@@ -1,3 +1,18 @@
+Package: calculator
+Version: 0.1.0-7
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 23615
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: Calculator
+Filename: pool/main/c/calculator/calculator_0.1.0-7_amd64.deb
+Size: 9234984
+MD5sum: dea6731144a943750ee7c457e04f8ab2
+SHA1: 0de6f475db099803dabad06ed4e322b75617805a
+SHA256: ce70ddd402944708e54ac67c8b9117b42398869870b8d653cd1782b2ba923be2
+
 Package: fin
 Version: 0.1.0-5
 Architecture: amd64
@@ -169,6 +184,36 @@ Size: 19788908
 MD5sum: 99e66efd2fb0056ad6c0e80d8add2365
 SHA1: 1312d0525d355ff1df10812da329c3dc37f94e91
 SHA256: 44009c3ac53ecc5e787749582ba0cf42a5a6e623800a721c87e274db51c73de1
+
+Package: textedit
+Version: 0.1.0-4
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 24219
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: TextEdit
+Filename: pool/main/t/textedit/textedit_0.1.0-4_amd64.deb
+Size: 9393084
+MD5sum: e899ea81e6590aae0a3677b68dbe4dde
+SHA1: e432a6fb9c91c3bc2a31e2f55c485370079c2612
+SHA256: 6aec81400901bc848815a2d103fb8a759add3c4074b7375136afb4fec7762c83
+
+Package: textedit
+Version: 0.1.0-5
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 24219
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: TextEdit
+Filename: pool/main/t/textedit/textedit_0.1.0-5_amd64.deb
+Size: 9396028
+MD5sum: 0f6d63aad9c15a6b70dd42ff0d1e9d98
+SHA1: 479e5727f76c4a8284ed8ec2b5ebb9f6d96c4b87
+SHA256: 6c363afc7166e15a1f54b802d94e69569f65017f1c76283a8f58a946d2de5004
 
 Package: tyde
 Version: 0.4.99-5

@@ -1,9 +1,41 @@
 {
-  "generated": "2026-12-05T16:37:32.386336548Z",
+  "generated": "2026-12-06T22:16:20.821473424Z",
   "suites": [
     "stable"
   ],
   "packages": [
+    {
+      "name": "calculator",
+      "version": "0.1.0-7",
+      "component": "main",
+      "section": "misc",
+      "description": "Calculator",
+      "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
+      "installedSize": 22401024,
+      "downloads": [
+        {
+          "architecture": "amd64",
+          "version": "0.1.0-7",
+          "filename": "pool/main/c/calculator/calculator_0.1.0-7_amd64.deb",
+          "size": 9234984,
+          "sha256": "ce70ddd402944708e54ac67c8b9117b42398869870b8d653cd1782b2ba923be2"
+        },
+        {
+          "architecture": "arm64",
+          "version": "0.1.0-7",
+          "filename": "pool/main/c/calculator/calculator_0.1.0-7_arm64.deb",
+          "size": 8445256,
+          "sha256": "6bdde61cdc5d93362f3731722164a26092e486c719622f72e3166301dae75364"
+        },
+        {
+          "architecture": "i386",
+          "version": "0.1.0-7",
+          "filename": "pool/main/c/calculator/calculator_0.1.0-7_i386.deb",
+          "size": 8950816,
+          "sha256": "9c44bdc7d1f50d19262c37bf6a17e8bd083fbd3fa80132a0351943238087bb50"
+        }
+      ]
+    },
     {
       "name": "fin",
       "version": "0.1.0-5",
@@ -12,7 +44,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 36395008,
+      "installedSize": 34436096,
       "downloads": [
         {
           "architecture": "amd64",
@@ -44,7 +76,7 @@
       "section": "misc",
       "description": "File manager",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 25566208,
+      "installedSize": 24620032,
       "downloads": [
         {
           "architecture": "amd64",
@@ -109,7 +141,7 @@
       "section": "misc",
       "description": "FyneTerm",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 25746432,
+      "installedSize": 23955456,
       "downloads": [
         {
           "architecture": "amd64",
@@ -190,6 +222,38 @@
           "filename": "pool/main/s/surfy/surfy_0.0.2-5_arm64.deb",
           "size": 18244812,
           "sha256": "43b3efaa353b5138fbfdce944e51cdb806abb3fad4328c384e8a0bd195d76708"
+        }
+      ]
+    },
+    {
+      "name": "textedit",
+      "version": "0.1.0-5",
+      "component": "main",
+      "section": "misc",
+      "description": "TextEdit",
+      "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
+      "installedSize": 22967296,
+      "downloads": [
+        {
+          "architecture": "amd64",
+          "version": "0.1.0-5",
+          "filename": "pool/main/t/textedit/textedit_0.1.0-5_amd64.deb",
+          "size": 9396028,
+          "sha256": "6c363afc7166e15a1f54b802d94e69569f65017f1c76283a8f58a946d2de5004"
+        },
+        {
+          "architecture": "arm64",
+          "version": "0.1.0-5",
+          "filename": "pool/main/t/textedit/textedit_0.1.0-5_arm64.deb",
+          "size": 8582196,
+          "sha256": "7a85cd56423663011cf67968ba0bf97a58791ebdc9a49622e713f5becc70c37f"
+        },
+        {
+          "architecture": "i386",
+          "version": "0.1.0-5",
+          "filename": "pool/main/t/textedit/textedit_0.1.0-5_i386.deb",
+          "size": 9096896,
+          "sha256": "09dea096c2db9730cf74dbde6f017b65e45078010d96d2b5f9462c5a9f884752"
         }
       ]
     },
