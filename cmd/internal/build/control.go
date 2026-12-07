@@ -33,6 +33,9 @@ func writeControl(staging string, s *spec, installed []string) error {
 	if len(s.Depends) > 0 {
 		fmt.Fprintf(&b, "Depends: %s\n", strings.Join(s.Depends, ", "))
 	}
+	if len(s.Provides) > 0 {
+		fmt.Fprintf(&b, "Provides: %s\n", strings.Join(s.Provides, ", "))
+	}
 	fmt.Fprintf(&b, "Section: %s\n", s.Section)
 	fmt.Fprintf(&b, "Priority: %s\n", s.Priority)
 	if s.Homepage != "" {

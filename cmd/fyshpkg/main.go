@@ -97,6 +97,7 @@ func pkg(args []string) error {
 	priority := fs.String("priority", "", "package priority")
 	maintainer := fs.String("maintainer", "", "maintainer name and address")
 	depends := fs.String("depends", "", "comma-separated runtime dependencies, replacing the repo.json defaults")
+	provides := fs.String("provides", "", "comma-separated virtual packages this one provides, e.g. x-terminal-emulator")
 	description := fs.String("description", "", "one-line description (default: Comment from FyneApp.toml)")
 	homepage := fs.String("homepage", "", "project URL (default: Website from FyneApp.toml)")
 	prefix := fs.String("prefix", "/usr", "install prefix inside the package")
@@ -180,6 +181,9 @@ Flags:
 	}
 	if *depends != "" {
 		opts.Depends = splitList(*depends)
+	}
+	if *provides != "" {
+		opts.Provides = splitList(*provides)
 	}
 	if *arches != "" {
 		opts.Arches = splitList(*arches)
@@ -269,6 +273,7 @@ func makeProject(args []string) error {
 	priority := fs.String("priority", "", "package priority")
 	maintainer := fs.String("maintainer", "", "maintainer name and address")
 	depends := fs.String("depends", "", "runtime dependencies, used only if they cannot be read from the binaries")
+	provides := fs.String("provides", "", "comma-separated virtual packages this one provides, e.g. x-terminal-emulator")
 	buildDeps := fs.String("build-deps", "", "space or comma separated Debian packages the build needs, beyond those every Fyne build gets")
 	description := fs.String("description", "", "one-line description")
 	homepage := fs.String("homepage", "", "project URL")
@@ -354,6 +359,9 @@ Flags:
 	}
 	if *depends != "" {
 		opts.Depends = splitList(*depends)
+	}
+	if *provides != "" {
+		opts.Provides = splitList(*provides)
 	}
 	if *arches != "" {
 		opts.Arches = splitList(*arches)

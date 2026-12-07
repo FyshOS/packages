@@ -31,6 +31,7 @@ type Options struct {
 	Priority    string
 	Maintainer  string
 	Depends     []string
+	Provides    []string // virtual packages this one stands in for
 	Description string
 	Homepage    string
 	Prefix      string // install prefix, default /usr
@@ -234,6 +235,7 @@ type spec struct {
 	Priority    string
 	Maintainer  string
 	Depends     []string
+	Provides    []string // virtual packages this one stands in for
 	Description string
 	Homepage    string
 	Prefix      string
@@ -247,6 +249,7 @@ func resolve(app *FyneApp, opts Options, number int) (*spec, error) {
 		Priority:    opts.Priority,
 		Maintainer:  opts.Maintainer,
 		Depends:     opts.Depends,
+		Provides:    opts.Provides,
 		Description: opts.Description,
 		Homepage:    opts.Homepage,
 		Prefix:      opts.Prefix,

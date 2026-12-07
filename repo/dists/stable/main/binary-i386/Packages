@@ -105,6 +105,22 @@ MD5sum: 63a11c7b61c2251681a480ad830ea165
 SHA1: c13241e35a50c5c1e7c4ea783ed64228ab4d7a5d
 SHA256: 5bb254a6887ea412a3111cf5ac13d8a3693e826d0a8bfc8c021333207de68ac3
 
+Package: fyneterm
+Version: 0.1.1-7+b1
+Architecture: i386
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 24232
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Provides: x-terminal-emulator
+Section: misc
+Priority: optional
+Description: FyneTerm
+Filename: pool/main/f/fyneterm/fyneterm_0.1.1-7+b1_i386.deb
+Size: 9427644
+MD5sum: c7d7bb5f0f86b251ea154072e4b98c34
+SHA1: b5940c0e9570c94645e18ca254558fecaea16efb
+SHA256: 9552e6cc34d0ca61cf8ddea4b9302b7d9f22050064d06bcde77c1805c3ab17eb
+
 Package: fyshsaver
 Version: 0.1.0-12
 Architecture: i386

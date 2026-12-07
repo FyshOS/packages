@@ -128,6 +128,10 @@ come from `repo.json`. Packaging fails if no maintainer is set — Debian
 requires one. The default `depends` list covers what a Fyne application links
 against on a desktop system; narrow or widen it per package with `-depends`.
 
+A package that stands in for a Debian virtual package says so with `-provides`:
+fyneterm is built with `-provides x-terminal-emulator`, which is what stops
+packages that need a terminal from pulling in xterm.
+
 Note that fyne-cross reads `FyneApp.toml` from its working directory rather
 than from its `-dir` flag, so `fyshpkg` runs it inside the source directory.
 Name, id, icon and version are picked up from the file that way; only the build

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:16:20.821473424Z",
+  "generated": "2026-12-07T14:55:14.392134547Z",
   "suites": [
     "stable"
   ],
@@ -44,7 +44,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 34436096,
+      "installedSize": 36395008,
       "downloads": [
         {
           "architecture": "amd64",
@@ -76,7 +76,7 @@
       "section": "misc",
       "description": "File manager",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 24620032,
+      "installedSize": 25566208,
       "downloads": [
         {
           "architecture": "amd64",
@@ -136,33 +136,33 @@
     },
     {
       "name": "fyneterm",
-      "version": "0.1.1-7",
+      "version": "0.1.1-7+b1",
       "component": "main",
       "section": "misc",
       "description": "FyneTerm",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 23955456,
+      "installedSize": 25746432,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.1.1-7",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_amd64.deb",
-          "size": 9713864,
-          "sha256": "6f93ac55e911dbf4c0d290501131837333f6b97bce711c4211b3235c85454cfc"
+          "version": "0.1.1-7+b1",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7+b1_amd64.deb",
+          "size": 9713264,
+          "sha256": "bbe6a4dba607cec49e2699526f13751ca473ca43ce72d607c871b0037f5e2676"
         },
         {
           "architecture": "arm64",
-          "version": "0.1.1-7",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_arm64.deb",
-          "size": 8918368,
-          "sha256": "1b88db84b6d24469186d6d757f8b8c0c724c604feee2d922f84fde08d5815279"
+          "version": "0.1.1-7+b1",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7+b1_arm64.deb",
+          "size": 8917632,
+          "sha256": "6bafcf6095f2bee5f29a539f161da1dbd7a6b232f6e8ebe641c02d917983ff3b"
         },
         {
           "architecture": "i386",
-          "version": "0.1.1-7",
-          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7_i386.deb",
-          "size": 9428076,
-          "sha256": "5bb254a6887ea412a3111cf5ac13d8a3693e826d0a8bfc8c021333207de68ac3"
+          "version": "0.1.1-7+b1",
+          "filename": "pool/main/f/fyneterm/fyneterm_0.1.1-7+b1_i386.deb",
+          "size": 9427644,
+          "sha256": "9552e6cc34d0ca61cf8ddea4b9302b7d9f22050064d06bcde77c1805c3ab17eb"
         }
       ]
     },
@@ -174,7 +174,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 30802944,
+      "installedSize": 31227904,
       "downloads": [
         {
           "architecture": "amd64",
@@ -232,7 +232,7 @@
       "section": "misc",
       "description": "TextEdit",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 22967296,
+      "installedSize": 24800256,
       "downloads": [
         {
           "architecture": "amd64",
@@ -265,7 +265,7 @@
       "description": "FyshOS desktop environment",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 76563456,
+      "installedSize": 72650752,
       "downloads": [
         {
           "architecture": "amd64",

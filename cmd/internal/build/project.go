@@ -33,6 +33,8 @@ type ProjectOptions struct {
 	// Depends is used when dependencies cannot be worked out from the built
 	// binaries. Normally dpkg-shlibdeps does that job inside the container.
 	Depends []string
+	// Provides are the virtual packages this one stands in for.
+	Provides []string
 	// BuildDepends are the Debian packages the build needs beyond the usual.
 	// golang-go, make, dpkg-dev and FyneBuildDepends are always installed and
 	// need not be listed.
@@ -252,6 +254,7 @@ func resolveProject(source, metaDir string, opts ProjectOptions) (*spec, int, er
 		Priority:    opts.Priority,
 		Maintainer:  opts.Maintainer,
 		Depends:     opts.Depends,
+		Provides:    opts.Provides,
 		Description: opts.Description,
 		Homepage:    opts.Homepage,
 		Prefix:      opts.Prefix,
