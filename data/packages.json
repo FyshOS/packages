@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T14:55:14.392134547Z",
+  "generated": "2026-12-09T11:32:45.962194644Z",
   "suites": [
     "stable"
   ],
@@ -11,7 +11,7 @@
       "section": "misc",
       "description": "Calculator",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 22401024,
+      "installedSize": 24181760,
       "downloads": [
         {
           "architecture": "amd64",
@@ -44,7 +44,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 36395008,
+      "installedSize": 34436096,
       "downloads": [
         {
           "architecture": "amd64",
@@ -174,7 +174,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 31227904,
+      "installedSize": 33229824,
       "downloads": [
         {
           "architecture": "amd64",
@@ -201,27 +201,27 @@
     },
     {
       "name": "surfy",
-      "version": "0.0.2-5",
+      "version": "0.0.3-22",
       "component": "main",
       "section": "web",
       "description": "Internet browser",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 37371904,
+      "installedSize": 37502976,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.0.2-5",
-          "filename": "pool/main/s/surfy/surfy_0.0.2-5_amd64.deb",
-          "size": 19788908,
-          "sha256": "44009c3ac53ecc5e787749582ba0cf42a5a6e623800a721c87e274db51c73de1"
+          "version": "0.0.3-22",
+          "filename": "pool/main/s/surfy/surfy_0.0.3-22_amd64.deb",
+          "size": 19880720,
+          "sha256": "c614bebaa0397986eeecc79ad5a8d72d55d6f10fba6001382846bec9a13083d1"
         },
         {
           "architecture": "arm64",
-          "version": "0.0.2-5",
-          "filename": "pool/main/s/surfy/surfy_0.0.2-5_arm64.deb",
-          "size": 18244812,
-          "sha256": "43b3efaa353b5138fbfdce944e51cdb806abb3fad4328c384e8a0bd195d76708"
+          "version": "0.0.3-22",
+          "filename": "pool/main/s/surfy/surfy_0.0.3-22_arm64.deb",
+          "size": 18330276,
+          "sha256": "ff6e5081553d78c08587d7e57fd4147ce232f355fff8d9c313e44828f4269774"
         }
       ]
     },
