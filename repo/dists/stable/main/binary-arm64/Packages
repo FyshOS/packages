@@ -121,6 +121,22 @@ MD5sum: 64a946bc8bb1af1da1cb8457e0428095
 SHA1: ec50f55c38736a4aed4cbf4107975905c3f0cf57
 SHA256: 6bafcf6095f2bee5f29a539f161da1dbd7a6b232f6e8ebe641c02d917983ff3b
 
+Package: fyneterm
+Version: 0.1.2-8
+Architecture: arm64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 23397
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Provides: x-terminal-emulator
+Section: misc
+Priority: optional
+Description: FyneTerm
+Filename: pool/main/f/fyneterm/fyneterm_0.1.2-8_arm64.deb
+Size: 8921648
+MD5sum: b998a4f09d1314918e94b730a86d5be5
+SHA1: e23b19c3367a63cf77cf5686f0f1a4637502de69
+SHA256: 6a746df8038b4969e9a0a2b077690b4b0c2571bd56164b8305a736d52f284691
+
 Package: fyshsaver
 Version: 0.1.0-12
 Architecture: arm64
@@ -246,6 +262,21 @@ Size: 8582196
 MD5sum: 74da71e3a09a1ba00ea40a5d8039fe77
 SHA1: ff4317329d751f2afa67447e44f633610908c782
 SHA256: 7a85cd56423663011cf67968ba0bf97a58791ebdc9a49622e713f5becc70c37f
+
+Package: textedit
+Version: 0.1.1-6
+Architecture: arm64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 22429
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: TextEdit
+Filename: pool/main/t/textedit/textedit_0.1.1-6_arm64.deb
+Size: 8581584
+MD5sum: 199e3c7f9b365f2ebcd6c115e6ac1d15
+SHA1: 367290c659525e4ec3121132114886a10fb7d563
+SHA256: d44b21fe8c4f7a791333c60578f3f4e459a0a186f0f75582e457fadc2785713e
 
 Package: tyde
 Version: 0.4.99-5
