@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:50:41.947296952Z",
+  "generated": "2026-12-14T22:07:45.235059056Z",
   "suites": [
     "stable"
   ],
@@ -76,7 +76,7 @@
       "section": "misc",
       "description": "File manager",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 23707648,
+      "installedSize": 24620032,
       "downloads": [
         {
           "architecture": "amd64",
@@ -103,34 +103,34 @@
     },
     {
       "name": "fyne-applications",
-      "version": "0.3.0-6",
+      "version": "0.3.1-7",
       "component": "main",
       "section": "misc",
       "description": "Fyne Applications",
       "homepage": "https://apps.fyne.io",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 27793408,
+      "installedSize": 28995584,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.3.0-6",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_amd64.deb",
-          "size": 11162324,
-          "sha256": "464d0bc24f97162309e14b4f67847b4674e12d3913636eca6f26ac6c2bd1c400"
+          "version": "0.3.1-7",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.1-7_amd64.deb",
+          "size": 11162568,
+          "sha256": "9f3b1b0f4e693d0be862ef7ff502ffbda10c9ae90c820f0ceda7fa559b2633c6"
         },
         {
           "architecture": "arm64",
-          "version": "0.3.0-6",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_arm64.deb",
-          "size": 10155300,
-          "sha256": "018e029d2b91b37263d7712bdb4c7a0bce1e6b868956a58f5d563e896728df74"
+          "version": "0.3.1-7",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.1-7_arm64.deb",
+          "size": 10153504,
+          "sha256": "e258284d3f76e58422c6d490bf62f25f8fd2d2a7304238f75a9b68c70121a879"
         },
         {
           "architecture": "i386",
-          "version": "0.3.0-6",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_i386.deb",
-          "size": 10763676,
-          "sha256": "8cfa6518f32cc70ca8f3e080d68c731564eeca008424a46a533e099aa15afb46"
+          "version": "0.3.1-7",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.1-7_i386.deb",
+          "size": 10764320,
+          "sha256": "40e6fd6caf1abd42cfb44999ca0001784ca049960b442461d0c9ae8025abb4bd"
         }
       ]
     },
@@ -174,7 +174,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 31227904,
+      "installedSize": 33229824,
       "downloads": [
         {
           "architecture": "amd64",
@@ -207,7 +207,7 @@
       "description": "Internet browser",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 35124224,
+      "installedSize": 37502976,
       "downloads": [
         {
           "architecture": "amd64",
@@ -232,7 +232,7 @@
       "section": "misc",
       "description": "TextEdit",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 24800256,
+      "installedSize": 23830528,
       "downloads": [
         {
           "architecture": "amd64",
@@ -265,7 +265,7 @@
       "description": "FyshOS desktop environment",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 76563456,
+      "installedSize": 73140224,
       "downloads": [
         {
           "architecture": "amd64",

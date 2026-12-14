@@ -91,6 +91,22 @@ MD5sum: 961e3cf82b093d83cf0cb17a6b66e16a
 SHA1: 98f85a847b6020f212e926d43dacf3b993cc27a6
 SHA256: 018e029d2b91b37263d7712bdb4c7a0bce1e6b868956a58f5d563e896728df74
 
+Package: fyne-applications
+Version: 0.3.1-7
+Architecture: arm64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 26266
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Homepage: https://apps.fyne.io
+Description: Fyne Applications
+Filename: pool/main/f/fyne-applications/fyne-applications_0.3.1-7_arm64.deb
+Size: 10153504
+MD5sum: c5e5196b29c322dd77d2e44f96c887c5
+SHA1: e6220edf53cba3be092122842cc27a3f078f7f4a
+SHA256: e258284d3f76e58422c6d490bf62f25f8fd2d2a7304238f75a9b68c70121a879
+
 Package: fyneterm
 Version: 0.1.0-4
 Architecture: arm64

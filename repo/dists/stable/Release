@@ -2,28 +2,28 @@ Origin: FyshOS
 Label: FyshOS
 Suite: stable
 Codename: stable
-Date: Mon, 14 Dec 2026 21:50:37 UTC
-Valid-Until: Tue, 14 Dec 2027 21:50:37 UTC
+Date: Mon, 14 Dec 2026 22:07:39 UTC
+Valid-Until: Tue, 14 Dec 2027 22:07:39 UTC
 Architectures: amd64 arm64 i386
 Components: main
 Description: FyshOS package repository
 MD5Sum:
- 10e66e7bf7235756909c5f40ce63f33c            12070 main/binary-amd64/Packages
- 819f6352b37f68db64962d6bee19af42             2957 main/binary-amd64/Packages.gz
+ 2c7a29961812590a40b850080f2b8209            12638 main/binary-amd64/Packages
+ 2bfba7225ca2b16c671d8155ddf9ec69             3054 main/binary-amd64/Packages.gz
  fcc1c712f6778645ebd5fe848bb3865c               81 main/binary-amd64/Release
- 2d371f5fca26325e984e8e8832397e11            12070 main/binary-arm64/Packages
- e394fe9071b39c5f31c288c76e8be986             2961 main/binary-arm64/Packages.gz
+ faaf01096154787bd07444ded15f4ce9            12638 main/binary-arm64/Packages
+ 2cadce0faca18cb11f8e960e5544f52e             3059 main/binary-arm64/Packages.gz
  8df3d956882aae4dd6e70f8638006b4c               81 main/binary-arm64/Release
- 100a46979449416a53ab3c686ff2da7c             8764 main/binary-i386/Packages
- 7dda8624d813335ad384ca18987b858e             2310 main/binary-i386/Packages.gz
+ 621cc35cdf4b4f9ab705c396caed8ea1             9330 main/binary-i386/Packages
+ df22b917b2d6d4d1e2412f5ee23bd8d6             2409 main/binary-i386/Packages.gz
  4445fafb2cbffb767be666600f1b1cd4               80 main/binary-i386/Release
 SHA256:
- 1e23570762df1ffb6c8d1a92c289b3da9a40d261dfb6c2cef37d16629c443fce            12070 main/binary-amd64/Packages
- 644b951b046a4c7aaa5e707ae58dfb441784a8432ec21fe3758ab186e3fedc5b             2957 main/binary-amd64/Packages.gz
+ 9814ada6c331bcb88aa77828bb809065042596f17f8e93f7cd08d3d5e886bdd3            12638 main/binary-amd64/Packages
+ a18a4f99662981a63ca9665b32835b3b10f017579b504fa5c6de8712183c2ab8             3054 main/binary-amd64/Packages.gz
  ee4b6be87f354c8bbce231a9d8b6b616769e48c65a0028b4d06fff1fe0b28a10               81 main/binary-amd64/Release
- 2ff0c2c8d57c0ac31610ce2474e12b21440e4856dca7e318562f0f6dd3eaea18            12070 main/binary-arm64/Packages
- 06be3b93c63b02bb1996b0842d8e8d71bacb00716249b133b8f4d68bb54f332e             2961 main/binary-arm64/Packages.gz
+ cb6ba88a050abb4ff39d7020dd891d793ec5d025b44a0071f4214f3b3ce09e30            12638 main/binary-arm64/Packages
+ 9964b80d65d415ac4c0106ffc2f11ff8ae49fb9ed0b03eef0feddd8e0853a118             3059 main/binary-arm64/Packages.gz
  8ba103997c57b511eaa71d5ece1c7b45b947ef734c13e27c0a10f0825953e594               81 main/binary-arm64/Release
- 1bd4c3c38054d11a32c7e825bce76ff700f5b02ba1666e01aa983bc25d7624a1             8764 main/binary-i386/Packages
- d239d4dbff8fcb3b0be2d6b0ec39db93ac0bf03dbdbe2331266a32ade81c07b2             2310 main/binary-i386/Packages.gz
+ 3dd874cb78a50fd1492c95659ba28dad00f1592d9d9c318d706ed6af93d4ff52             9330 main/binary-i386/Packages
+ 8a6b6806adde23e078f3b2f03aa98e490ac32d44a9245d8c8131983eb186562f             2409 main/binary-i386/Packages.gz
  6efdd23208b33ac028eab3ef05749b1cca87ca2731bef83538f9cf387e9de789               80 main/binary-i386/Release
