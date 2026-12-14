@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T21:17:18.147790075Z",
+  "generated": "2026-12-14T21:50:41.947296952Z",
   "suites": [
     "stable"
   ],
@@ -103,34 +103,34 @@
     },
     {
       "name": "fyne-applications",
-      "version": "0.3.0-5",
+      "version": "0.3.0-6",
       "component": "main",
       "section": "misc",
       "description": "Fyne Applications",
       "homepage": "https://apps.fyne.io",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 28489728,
+      "installedSize": 27793408,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.3.0-5",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-5_amd64.deb",
-          "size": 11011440,
-          "sha256": "372ad260a44a66b2fb0686b00a2d037ec48fb01a16d0d72e328ad9acf1aa8ce8"
+          "version": "0.3.0-6",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_amd64.deb",
+          "size": 11162324,
+          "sha256": "464d0bc24f97162309e14b4f67847b4674e12d3913636eca6f26ac6c2bd1c400"
         },
         {
           "architecture": "arm64",
-          "version": "0.3.0-5",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-5_arm64.deb",
-          "size": 10029768,
-          "sha256": "2563eb9053fe6a84aaf309a0226c00fc8839116f9f7ce069f6bb59734690a6d0"
+          "version": "0.3.0-6",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_arm64.deb",
+          "size": 10155300,
+          "sha256": "018e029d2b91b37263d7712bdb4c7a0bce1e6b868956a58f5d563e896728df74"
         },
         {
           "architecture": "i386",
-          "version": "0.3.0-5",
-          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-5_i386.deb",
-          "size": 10578076,
-          "sha256": "020627f7763a57c26f7a0c817efc3785b8617c8daff9939668b5b028d5a1381b"
+          "version": "0.3.0-6",
+          "filename": "pool/main/f/fyne-applications/fyne-applications_0.3.0-6_i386.deb",
+          "size": 10763676,
+          "sha256": "8cfa6518f32cc70ca8f3e080d68c731564eeca008424a46a533e099aa15afb46"
         }
       ]
     },
@@ -174,7 +174,7 @@
       "description": "FyshOS screen saver and locker",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 30802944,
+      "installedSize": 31227904,
       "downloads": [
         {
           "architecture": "amd64",
