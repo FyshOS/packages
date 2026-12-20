@@ -169,6 +169,21 @@ MD5sum: 4264c65cdd0d85028c282d4444bd5692
 SHA1: 54416def8f928ea3bf8fe9031657502ce616d664
 SHA256: 8ef1778cbe0ed24180babe5d3576894b077d87cbb6dfbc5866c57b126b1b0ead
 
+Package: fysheye
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 27052
+Depends: libc6, libgl1, libx11-6, libxcursor1, libxi6, libxinerama1, libxrandr2, libxxf86vm1
+Section: misc
+Priority: optional
+Description: FyshEye
+Filename: pool/main/f/fysheye/fysheye_0.1.0-1_amd64.deb
+Size: 11626432
+MD5sum: 64653d93df0b13e1d8140848b99bb444
+SHA1: c1e23b96775e01e3ba2f85a60e1f928f961616be
+SHA256: 66dd8b2c1f98169906291cddc4c84e1789f5244bd05578eb50ccc745a5bf8df8
+
 Package: fyshsaver
 Version: 0.1.0-12
 Architecture: amd64
@@ -357,4 +372,20 @@ Size: 38742384
 MD5sum: 2f96edeb5b4b1c70aa05c493c2bada96
 SHA1: 51bece70367be43e6aad6c8024436de6096f285a
 SHA256: 986a2435a84c30a63a9d56a20c6961daf00cbc57cb6d83cc911d7c1e9eabff95
+
+Package: tyde
+Version: 0.5.2-1
+Architecture: amd64
+Maintainer: Andy Williams <andy@fyne.io>
+Installed-Size: 82939
+Depends: libc6 (>= 2.38), libgl1, libpam0g (>= 0.99.7.1)
+Section: x11
+Priority: optional
+Homepage: https://fyshos.com
+Description: FyshOS desktop environment
+Filename: pool/main/t/tyde/tyde_0.5.2-1_amd64.deb
+Size: 40734208
+MD5sum: 373958276c901aa903baed2c3ce73b7f
+SHA1: d7238f9e0a9d2b31a956d31f721734e720879c89
+SHA256: a58cc46f324fbbf42df5c5ae0fbb5b215e4d17f03795a02dd15b7e4d06ae92b6
 

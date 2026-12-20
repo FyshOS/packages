@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:07:45.235059056Z",
+  "generated": "2026-12-20T21:20:07.36646411Z",
   "suites": [
     "stable"
   ],
@@ -11,7 +11,7 @@
       "section": "misc",
       "description": "Calculator",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 24181760,
+      "installedSize": 22401024,
       "downloads": [
         {
           "architecture": "amd64",
@@ -44,7 +44,7 @@
       "description": "FyshOS login manager",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 36395008,
+      "installedSize": 34041856,
       "downloads": [
         {
           "architecture": "amd64",
@@ -76,7 +76,7 @@
       "section": "misc",
       "description": "File manager",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 24620032,
+      "installedSize": 25566208,
       "downloads": [
         {
           "architecture": "amd64",
@@ -109,7 +109,7 @@
       "description": "Fyne Applications",
       "homepage": "https://apps.fyne.io",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 28995584,
+      "installedSize": 26896384,
       "downloads": [
         {
           "architecture": "amd64",
@@ -141,7 +141,7 @@
       "section": "misc",
       "description": "FyneTerm",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 25749504,
+      "installedSize": 23958528,
       "downloads": [
         {
           "architecture": "amd64",
@@ -163,6 +163,38 @@
           "filename": "pool/main/f/fyneterm/fyneterm_0.1.2-8_i386.deb",
           "size": 9428064,
           "sha256": "bf3a10dff78a666e4dab2f1952b641e2df0f1fdb21f8d84ab36915718101a2fb"
+        }
+      ]
+    },
+    {
+      "name": "fysheye",
+      "version": "0.1.0-1",
+      "component": "main",
+      "section": "misc",
+      "description": "FyshEye",
+      "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
+      "installedSize": 25848832,
+      "downloads": [
+        {
+          "architecture": "amd64",
+          "version": "0.1.0-1",
+          "filename": "pool/main/f/fysheye/fysheye_0.1.0-1_amd64.deb",
+          "size": 11626432,
+          "sha256": "66dd8b2c1f98169906291cddc4c84e1789f5244bd05578eb50ccc745a5bf8df8"
+        },
+        {
+          "architecture": "arm64",
+          "version": "0.1.0-1",
+          "filename": "pool/main/f/fysheye/fysheye_0.1.0-1_arm64.deb",
+          "size": 10383084,
+          "sha256": "54afe8cccd544c18a1d3781994afc45ff21c30c21b98b62d5def716666ff6301"
+        },
+        {
+          "architecture": "i386",
+          "version": "0.1.0-1",
+          "filename": "pool/main/f/fysheye/fysheye_0.1.0-1_i386.deb",
+          "size": 11331924,
+          "sha256": "38ccb38f0a9fbb10f1636e6dc38288546ab65729c0234d5137964023816ad4a6"
         }
       ]
     },
@@ -232,7 +264,7 @@
       "section": "misc",
       "description": "TextEdit",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 23830528,
+      "installedSize": 22967296,
       "downloads": [
         {
           "architecture": "amd64",
@@ -259,34 +291,34 @@
     },
     {
       "name": "tyde",
-      "version": "0.5.1-1",
+      "version": "0.5.2-1",
       "component": "main",
       "section": "x11",
       "description": "FyshOS desktop environment",
       "homepage": "https://fyshos.com",
       "maintainer": "Andy Williams \u003candy@fyne.io\u003e",
-      "installedSize": 73140224,
+      "installedSize": 84929536,
       "downloads": [
         {
           "architecture": "amd64",
-          "version": "0.5.1-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.1-1_amd64.deb",
-          "size": 38742384,
-          "sha256": "986a2435a84c30a63a9d56a20c6961daf00cbc57cb6d83cc911d7c1e9eabff95"
+          "version": "0.5.2-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.2-1_amd64.deb",
+          "size": 40734208,
+          "sha256": "a58cc46f324fbbf42df5c5ae0fbb5b215e4d17f03795a02dd15b7e4d06ae92b6"
         },
         {
           "architecture": "arm64",
-          "version": "0.5.1-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.1-1_arm64.deb",
-          "size": 35779656,
-          "sha256": "2ef2e8b8b5e296295696e32970f059ba0a09eda1f5448e10d85753e69aa7858b"
+          "version": "0.5.2-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.2-1_arm64.deb",
+          "size": 37682500,
+          "sha256": "2d58f0a8a7a545cfab51c7414ae9eeb8558d31c7f9901eaccab3db71a66a9d11"
         },
         {
           "architecture": "i386",
-          "version": "0.5.1-1",
-          "filename": "pool/main/t/tyde/tyde_0.5.1-1_i386.deb",
-          "size": 37377464,
-          "sha256": "acd23c697eadd002319984efa6dc01afe09a0f3b64e7c96f3e2b01cd5f3c3b43"
+          "version": "0.5.2-1",
+          "filename": "pool/main/t/tyde/tyde_0.5.2-1_i386.deb",
+          "size": 39368128,
+          "sha256": "eaff05ed09e3b7b639a48331bcb02e07bb3b3ffde68542ef59cb830569251ade"
         }
       ]
     }
